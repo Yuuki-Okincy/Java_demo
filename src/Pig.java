@@ -29,7 +29,7 @@ public class Pig {
     }
 
     void setAtk(int atk){
-        this.color=color;
+        this.atk=atk;
     }
     int getAtk(){
         return this.atk;
